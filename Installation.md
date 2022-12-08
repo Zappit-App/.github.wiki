@@ -1,5 +1,3 @@
-# Installation
-
 Please note that **all** services must be running for the app to work properly.
 
 ## Prerequisites
